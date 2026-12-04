@@ -323,7 +323,7 @@
 
   function optionTile(icon, href, label, sub) {
     return `<a class="tile option" href="${href}">
-      <span class="option__top"><span class="option__icon">${svg(ICONS[icon], 20)}</span>${chevron}</span>
+      <span class="option__top"><span class="option__icon option__icon--${icon}">${svg(ICONS[icon], 20)}</span>${chevron}</span>
       <span class="tile__main"><span class="tile__title">${esc(label)}</span><span class="tile__sub">${esc(sub)}</span></span>${chevron}</a>`;
   }
 
@@ -481,7 +481,7 @@
     body.innerHTML = `
       <div class="located">
         <div class="located__where">
-          <span class="option__icon">${svg(ICONS.near, 20)}</span>
+          <span class="option__icon option__icon--near">${svg(ICONS.near, 20)}</span>
           <div><p class="hint">${loc.source === 'gps' ? 'Using your GPS location' : 'Selected location'}</p>
             <strong>${esc(loc.label)}</strong></div>
           <button class="btn btn--secondary btn--sm" type="button" id="changeLoc">Change</button>
