@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Career Counselling India</title>
+  <meta name="description" content="Find the courses you are eligible for after Class 10, Class 12, graduation, post-graduation or Ph.D in India — with entrance exams and colleges near you.">
+  <meta name="theme-color" content="#6750A4">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="appbar">
+    <button class="appbar__back" id="backBtn" type="button" aria-label="Back" hidden>
+      <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M15.4 7.4 14 6l-6 6 6 6 1.4-1.4L10.8 12z" fill="currentColor"/></svg>
+    </button>
+    <a class="appbar__brand" href="#/">
+      <img src="icons/icon-192.png" alt="" width="28" height="28">
+      <span>Career Counselling <small>India</small></span>
+    </a>
+    <button class="appbar__install" id="installBtn" type="button" hidden>Install app</button>
+  </header>
+
+  <main id="app" class="container" tabindex="-1" aria-live="polite"></main>
+
+  <footer class="footer">
+    <p>Information is indicative and compiled for guidance. Eligibility, exam dates and seats change every year — always confirm on the official website before applying.</p>
+  </footer>
+
+  <div class="toast" id="toast" role="status" hidden></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

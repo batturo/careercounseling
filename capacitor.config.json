@@ -1,0 +1,6 @@
+{
+  "appId": "in.careercounseling.app",
+  "appName": "Career Counselling India",
+  "webDir": "docs",
+  "android": { "backgroundColor": "#fdf7ff" }
+}
