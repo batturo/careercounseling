@@ -1,5 +1,5 @@
 /* Offline cache for the app shell. Bump VERSION whenever files change. */
-const VERSION = 'cc-v1';
+const VERSION = 'cc-v2';
 const ASSETS = [
   './', './index.html', './manifest.webmanifest',
   './css/styles.css', './js/data.js', './js/engine.js', './js/app.js',
